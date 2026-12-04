@@ -1,0 +1,1 @@
+# AdMob yayıncı kimliği eklenince scripts/build-site.mjs bu satırı yazar
