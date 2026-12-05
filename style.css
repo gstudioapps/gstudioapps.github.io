@@ -6,3 +6,4 @@ header a{color:var(--ac);text-decoration:none;font-weight:700}.lang{font-weight:
 main{max-width:760px;margin:0 auto;padding:8px 20px 48px}h1{font-size:28px;line-height:1.25}h2{margin-top:32px;font-size:21px}h3{font-size:17px}
 a{color:var(--ac);overflow-wrap:anywhere}p,li{color:var(--fg)}.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}
 th,td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}th{color:var(--mut)}
+.logo{display:block;margin:24px auto 0;border-radius:50%}
